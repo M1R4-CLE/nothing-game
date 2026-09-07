@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DO NOTHING</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="game-container">
+      <button id="mute-btn" class="mute-btn" title="Toggle Mute">🔊</button>
+      <div class="header">
+        <h1>DO NOTHING</h1>
+        <div class="stats">
+          <span id="click-counter">Clicks: 0</span>
+          <span id="timer">⏱️ 00:00</span>
+        </div>
+      </div>
+
+      <div id="room">
+        <div class="object" id="chair" data-type="chair">🪑</div>
+        <div class="object" id="painting" data-type="painting">🖼️</div>
+        <div class="object" id="computer" data-type="computer">💻</div>
+        <div class="object" id="window" data-type="window">🪟</div>
+        <div class="object" id="door" data-type="door">🚪</div>
+        <div class="object" id="lamp" data-type="lamp">💡</div>
+        <div class="object" id="book" data-type="book">📚</div>
+        <div class="object" id="plant" data-type="plant">🌱</div>
+        <div class="object" id="mug" data-type="mug">☕</div>
+        <div class="object" id="clock" data-type="clock">🕰️</div>
+        <div class="object" id="teddy" data-type="teddy bear">🧸</div>
+        <div class="object" id="trashcan" data-type="trashcan">🗑️</div>
+        <div class="object" id="box" data-type="box">📦</div>
+        <div class="object" id="phone" data-type="phone">📱</div>
+        <div class="object" id="keys" data-type="keys">🗝️</div>
+        <div class="object" id="globe" data-type="globe">🌍</div>
+        <div class="object" id="video" data-type="video">📺</div>
+        <div class="object" id="file" data-type="file">📄</div>
+      </div>
+
+      <div id="message-box">
+        <p id="message">Welcome. Do nothing.</p>
+      </div>
+
+      <div id="notification" style="display: none"></div>
+    </div>
+
+    <script src="DoNothingGame.js"></script>
+    <script>
+      window.onload = () => {
+        new DoNothingGame();
+      };
+    </script>
+  </body>
+</html>

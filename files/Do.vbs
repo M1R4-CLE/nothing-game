@@ -1,0 +1,1 @@
+MsgBox "I told you to do nothing.", 48, "Do Nothing Game"
